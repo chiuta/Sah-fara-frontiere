@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version:** 15.3.3 · **Last updated:** 2026-11-19
+**Version:** 15.3.3 · **Last updated:** 2026-11-22
 
 Interface languages: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -18,7 +18,7 @@ An atlas/encyclopedia of chess variants: 706 variants and 299 lexicon entries, w
 
 ## What it is
 
-Șah fără frontiere ("Chess without borders") is an atlas in a single HTML file (v14.6.4, last updated on 22 October 2026; the atlas content is dated 14 October 2026; made for the Atlantykron 2026 workshop) with 1005 entries: 706 chess variants (online, modern, historical, regional, geometric, fairy, large-board, with AI) and 299 lexicon terms (history, AI, players, openings). According to the "About this atlas" section, the file is generated from a Python script and a JSON data file, with no runtime dependencies, implemented in AI-assisted iterations.
+Șah fără frontiere ("Chess without borders") is an atlas in a single HTML file (v14.6.4, last updated on 2026-11-22; the atlas content is dated 2026-11-22; made for the Atlantykron 2026 workshop) with 1005 entries: 706 chess variants (online, modern, historical, regional, geometric, fairy, large-board, with AI) and 299 lexicon terms (history, AI, players, openings). According to the "About this atlas" section, the file is generated from a Python script and a JSON data file, with no runtime dependencies, implemented in AI-assisted iterations.
 
 ## Features
 
