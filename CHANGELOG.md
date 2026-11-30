@@ -2,6 +2,10 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH. Istoricul detaliat al versiunilor 14.x se află în secțiunea „Istoric / Changelog” din `README.ro.md`.
 
+## 15.3.4 — 2026-11-30
+
+fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
+
 ## 15.3.3 — 2026-11-19
 
 - Memoria locală (`localStorage`) cu o valoare coruptă (`null`, număr, listă) la cheile realizărilor, statisticilor de joc sau ale hărții ELO făcea să cadă panoul „Realizări” (`Object.keys(null)`) sau să rămână fără hartă ELO; citirile validează acum tipul și pornesc de la zero când valoarea nu e cea așteptată (constatat de bateria adversarială din 19 noiembrie 2026)
