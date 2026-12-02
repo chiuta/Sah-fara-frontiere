@@ -122,7 +122,7 @@ fff-kit 1.1.4: alvos de toque e tamanho mínimo do texto; alvos de toque e texto
 
 ## Licença
 
-MIT — veja o ficheiro `LICENSE`. O cabeçalho de `index.html` e o texto da interface indicam a mesma licença (uma menção anterior de «CC-BY-SA 4.0» na interface foi removida na auditoria, 2026-10-11, para eliminar a contradição).
+Apache-2.0 — veja o ficheiro `LICENSE`. O cabeçalho de `index.html` e o texto da interface indicam a mesma licença (uma menção anterior de «CC-BY-SA 4.0» na interface foi removida na auditoria, 2026-10-11, para eliminar a contradição).
 
 Exceção — materiais de terceiros: os resumos e descrições de algumas variantes apoiam-se em fontes públicas (Wikipédia, FIDE, Lichess, chessvariants.com), indicadas na aplicação como ligações e agradecimentos. A licença MIT abrange a contribuição original do autor (código, seleção, textos próprios); qualquer texto retirado ou adaptado de terceiros permanece sob a licença da fonte (p. ex. CC BY-SA para a Wikipédia) e deve ser verificado por quem o reutilize.
 

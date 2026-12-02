@@ -122,7 +122,7 @@ fff-kit 1.1.4: Touch-Ziele und Mindestschriftgröße; Touch-Ziele und Text korri
 
 ## Lizenz
 
-MIT — siehe Datei `LICENSE`. Der Kopf von `index.html` und der Text der Oberfläche geben dieselbe Lizenz an (ein früherer Hinweis „CC-BY-SA 4.0“ in der Oberfläche wurde beim Audit, 2026-10-11, entfernt, um den Widerspruch zu beseitigen).
+Apache-2.0 — siehe Datei `LICENSE`. Der Kopf von `index.html` und der Text der Oberfläche geben dieselbe Lizenz an (ein früherer Hinweis „CC-BY-SA 4.0“ in der Oberfläche wurde beim Audit, 2026-10-11, entfernt, um den Widerspruch zu beseitigen).
 
 Ausnahme — Material Dritter: Die Zusammenfassungen und Beschreibungen einiger Varianten stützen sich auf öffentliche Quellen (Wikipedia, FIDE, Lichess, chessvariants.com), in der Anwendung als Links und Danksagungen angegeben. Die MIT-Lizenz deckt den eigenen Beitrag des Autors ab (Code, Auswahl, eigene Texte); jeder von Dritten übernommene oder angepasste Text bleibt unter der Lizenz der Quelle (z. B. CC BY-SA für Wikipedia) und muss von demjenigen geprüft werden, der ihn weiterverwendet.
 

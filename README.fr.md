@@ -122,7 +122,7 @@ fff-kit 1.1.4 : cibles tactiles et taille de texte minimale; cibles tactiles et 
 
 ## Licence
 
-MIT — voir le fichier `LICENSE`. L'en-tête de `index.html` et le texte de l'interface indiquent la même licence (une ancienne mention « CC-BY-SA 4.0 » dans l'interface a été supprimée lors de l'audit, 2026-10-11, pour éliminer la contradiction).
+Apache-2.0 — voir le fichier `LICENSE`. L'en-tête de `index.html` et le texte de l'interface indiquent la même licence (une ancienne mention « CC-BY-SA 4.0 » dans l'interface a été supprimée lors de l'audit, 2026-10-11, pour éliminer la contradiction).
 
 Exception — matériaux de tiers : les résumés et descriptions de certaines variantes s'appuient sur des sources publiques (Wikipedia, FIDE, Lichess, chessvariants.com), indiquées dans l'application sous forme de liens et de remerciements. La licence MIT couvre la contribution originale de l'auteur (code, sélection, textes propres) ; tout texte repris ou adapté de tiers reste sous la licence de la source (p. ex. CC BY-SA pour Wikipedia) et doit être vérifié par quiconque le réutilise.
 

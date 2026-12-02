@@ -134,7 +134,7 @@ fff-kit 1.1.4: touch targets and minimum text size; touch targets and text size 
 
 ## License
 
-MIT — see the `LICENSE` file. The header in `index.html` and the interface text indicate the same license (an earlier "CC-BY-SA 4.0" mention in the interface was removed during the audit, 2026-10-11, to eliminate the contradiction).
+Apache-2.0 — see the `LICENSE` file. The header in `index.html` and the interface text indicate the same license (an earlier "CC-BY-SA 4.0" mention in the interface was removed during the audit, 2026-10-11, to eliminate the contradiction).
 
 Exception — third-party material: the summaries and descriptions of some variants rely on public sources (Wikipedia, FIDE, Lichess, chessvariants.com), indicated in the application as links and acknowledgements. The MIT license covers the author's original contribution (code, selection, own texts); any text taken or adapted from third parties remains under the source's license (e.g. CC BY-SA for Wikipedia) and must be checked by whoever reuses it.
 
@@ -148,7 +148,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf. The application p
 
 ## English summary
 
-Șah fără frontiere is a single-file chess-variants atlas: 706 variants plus 299 lexicon entries, with search, filters, playable engines (local AI, PGN/FEN export, local ELO), a 7-day guided course, badges and CSV/BibTeX export. Since 14.4.0 a "Chess table" for standard chess adds two-player play over WebRTC (manual signalling, no server), a simple local analyzer, a deterministic daily mate puzzle, "why can't I move?" explanations, keyboard play with spoken announcements and a local Elo tournament (the 706 variants are not covered). Everything runs locally; progress is kept in localStorage (`sah-fara-frontiere.` keys) and no external requests were found in the code. Licensed MIT for the author's own contribution (see LICENSE); third-party-derived summaries keep their source licences.
+Șah fără frontiere is a single-file chess-variants atlas: 706 variants plus 299 lexicon entries, with search, filters, playable engines (local AI, PGN/FEN export, local ELO), a 7-day guided course, badges and CSV/BibTeX export. Since 14.4.0 a "Chess table" for standard chess adds two-player play over WebRTC (manual signalling, no server), a simple local analyzer, a deterministic daily mate puzzle, "why can't I move?" explanations, keyboard play with spoken announcements and a local Elo tournament (the 706 variants are not covered). Everything runs locally; progress is kept in localStorage (`sah-fara-frontiere.` keys) and no external requests were found in the code. Licensed Apache-2.0 for the author's own contribution (see LICENSE); third-party-derived summaries keep their source licences.
 
 ## Audit
 

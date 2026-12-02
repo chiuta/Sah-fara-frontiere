@@ -136,9 +136,9 @@ fff-kit 1.1.4: ținte tactile și text minim; ținte tactile/text corectate.
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE`. Antetul din `index.html` și textul din interfață indică aceeași licență (o mențiune anterioară „CC-BY-SA 4.0” din interfață a fost eliminată la audit, 2026-10-11, pentru a elimina contradicția).
+Apache-2.0 — vezi fișierul `LICENSE`. Antetul din `index.html` și textul din interfață indică aceeași licență (o mențiune anterioară „CC-BY-SA 4.0” din interfață a fost eliminată la audit, 2026-10-11, pentru a elimina contradicția).
 
-Excepție — materiale terțe: rezumatele și descrierile unor variante se sprijină pe surse publice (Wikipedia, FIDE, Lichess, chessvariants.com), indicate în aplicație ca linkuri și mulțumiri. Licența MIT acoperă contribuția originală a autorului (cod, selecție, texte proprii); orice text preluat sau adaptat de la terți rămâne sub licența sursei (de ex. CC BY-SA pentru Wikipedia) și trebuie verificat de cine îl reutilizează.
+Excepție — materiale terțe: rezumatele și descrierile unor variante se sprijină pe surse publice (Wikipedia, FIDE, Lichess, chessvariants.com), indicate în aplicație ca linkuri și mulțumiri. Licența Apache-2.0 acoperă contribuția originală a autorului (cod, selecție, texte proprii); orice text preluat sau adaptat de la terți rămâne sub licența sursei (de ex. CC BY-SA pentru Wikipedia) și trebuie verificat de cine îl reutilizează.
 
 ## Mărci
 
@@ -150,7 +150,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf. Aplicația îl pr
 
 ## Rezumat
 
-Șah fără frontiere este un atlas al variantelor de șah într-un singur fișier: 706 variante plus 299 de intrări de lexicon, cu căutare, filtre, motoare jucabile (AI local, export PGN/FEN, ELO local), un curs ghidat de 7 zile, insigne și export CSV/BibTeX. Din 14.4.0, o „Masă de joc” pentru șahul standard adaugă joc în doi prin WebRTC (semnalizare manuală, fără server), un analizor local simplu, o problemă zilnică de mat determinist, explicații „de ce nu pot muta?”, joc cu tastatura cu anunțuri vocale și un turneu Elo local (cele 706 variante nu sunt acoperite). Totul rulează local; progresul se păstrează în localStorage (chei `sah-fara-frontiere.`) și nu s-au găsit cereri externe în cod. Licență MIT pentru contribuția proprie a autorului (vezi LICENSE); rezumatele derivate din terți își păstrează licențele sursă.
+Șah fără frontiere este un atlas al variantelor de șah într-un singur fișier: 706 variante plus 299 de intrări de lexicon, cu căutare, filtre, motoare jucabile (AI local, export PGN/FEN, ELO local), un curs ghidat de 7 zile, insigne și export CSV/BibTeX. Din 14.4.0, o „Masă de joc” pentru șahul standard adaugă joc în doi prin WebRTC (semnalizare manuală, fără server), un analizor local simplu, o problemă zilnică de mat determinist, explicații „de ce nu pot muta?”, joc cu tastatura cu anunțuri vocale și un turneu Elo local (cele 706 variante nu sunt acoperite). Totul rulează local; progresul se păstrează în localStorage (chei `sah-fara-frontiere.`) și nu s-au găsit cereri externe în cod. Licență Apache-2.0 pentru contribuția proprie a autorului (vezi LICENSE); rezumatele derivate din terți își păstrează licențele sursă.
 
 ## Audit
 

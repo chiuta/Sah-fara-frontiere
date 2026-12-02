@@ -122,7 +122,7 @@ fff-kit 1.1.4: érintési célok és minimális szövegméret; érintési célok
 
 ## Licenc
 
-MIT — lásd a `LICENSE` fájlt. Az `index.html` fejléce és a felület szövege ugyanazt a licencet jelzi (a felületen korábban szereplő „CC-BY-SA 4.0” említést az auditban, 2026-10-11-én eltávolítottuk az ellentmondás megszüntetésére).
+Apache-2.0 — lásd a `LICENSE` fájlt. Az `index.html` fejléce és a felület szövege ugyanazt a licencet jelzi (a felületen korábban szereplő „CC-BY-SA 4.0” említést az auditban, 2026-10-11-én eltávolítottuk az ellentmondás megszüntetésére).
 
 Kivétel — harmadik felek anyagai: egyes változatok összefoglalói és leírásai nyilvános forrásokra (Wikipedia, FIDE, Lichess, chessvariants.com) támaszkodnak, amelyeket az alkalmazás hivatkozásként és köszönetnyilvánításként tüntet fel. Az MIT licenc a szerző eredeti hozzájárulását fedi (kód, válogatás, saját szövegek); a harmadik féltől átvett vagy adaptált szövegek a forrás licence alatt maradnak (pl. CC BY-SA a Wikipedia esetében), és azt újrafelhasználójának kell ellenőriznie.
 
