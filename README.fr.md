@@ -124,7 +124,7 @@ fff-kit 1.1.4 : cibles tactiles et taille de texte minimale; cibles tactiles et 
 
 Apache-2.0 — voir le fichier `LICENSE`. L'en-tête de `index.html` et le texte de l'interface indiquent la même licence (une ancienne mention « CC-BY-SA 4.0 » dans l'interface a été supprimée lors de l'audit, 2026-10-11, pour éliminer la contradiction).
 
-Exception — matériaux de tiers : les résumés et descriptions de certaines variantes s'appuient sur des sources publiques (Wikipedia, FIDE, Lichess, chessvariants.com), indiquées dans l'application sous forme de liens et de remerciements. La licence MIT couvre la contribution originale de l'auteur (code, sélection, textes propres) ; tout texte repris ou adapté de tiers reste sous la licence de la source (p. ex. CC BY-SA pour Wikipedia) et doit être vérifié par quiconque le réutilise.
+Exception — matériaux de tiers : les résumés et descriptions de certaines variantes s'appuient sur des sources publiques (Wikipedia, FIDE, Lichess, chessvariants.com), indiquées dans l'application sous forme de liens et de remerciements. La licence Apache-2.0 couvre la contribution originale de l'auteur (code, sélection, textes propres) ; tout texte repris ou adapté de tiers reste sous la licence de la source (p. ex. CC BY-SA pour Wikipedia) et doit être vérifié par quiconque le réutilise.
 
 ## Marques
 
@@ -135,7 +135,7 @@ Les noms de jeux sont des dénominations commerciales de leurs titulaires, utili
 Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf. L'application le présente comme auteur, développeur et musicien, avec des mentions du projet TROM, des éditions Tornada et du Centrul StrING.
 
 ## Résumé
-Șah fără frontiere est un atlas de variantes d'échecs en un seul fichier : 706 variantes plus 299 entrées de lexique, avec recherche, filtres, moteurs jouables (IA locale, export PGN/FEN, ELO local), un cours guidé de 7 jours, des badges et un export CSV/BibTeX. Depuis la 14.4.0, une « Table d'échecs » pour les échecs standard ajoute le jeu à deux via WebRTC (signalisation manuelle, sans serveur), un analyseur local simple, un problème de mat quotidien déterministe, des explications « pourquoi ne puis-je pas jouer ? », le jeu au clavier avec annonces vocales et un tournoi Elo local (les 706 variantes ne sont pas couvertes). Tout s'exécute en local ; la progression est conservée dans localStorage (clés `sah-fara-frontiere.`) et aucune requête externe n'a été trouvée dans le code. Sous licence MIT pour la contribution propre de l'auteur (voir LICENSE) ; les résumés dérivés de tiers conservent leurs licences d'origine.
+Șah fără frontiere est un atlas de variantes d'échecs en un seul fichier : 706 variantes plus 299 entrées de lexique, avec recherche, filtres, moteurs jouables (IA locale, export PGN/FEN, ELO local), un cours guidé de 7 jours, des badges et un export CSV/BibTeX. Depuis la 14.4.0, une « Table d'échecs » pour les échecs standard ajoute le jeu à deux via WebRTC (signalisation manuelle, sans serveur), un analyseur local simple, un problème de mat quotidien déterministe, des explications « pourquoi ne puis-je pas jouer ? », le jeu au clavier avec annonces vocales et un tournoi Elo local (les 706 variantes ne sont pas couvertes). Tout s'exécute en local ; la progression est conservée dans localStorage (clés `sah-fara-frontiere.`) et aucune requête externe n'a été trouvée dans le code. Sous licence Apache-2.0 pour la contribution propre de l'auteur (voir LICENSE) ; les résumés dérivés de tiers conservent leurs licences d'origine.
 
 ## Audit
 

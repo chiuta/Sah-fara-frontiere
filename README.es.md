@@ -124,7 +124,7 @@ fff-kit 1.1.4: objetivos táctiles y tamaño mínimo de texto; objetivos táctil
 
 Apache-2.0 — véase el archivo `LICENSE`. La cabecera de `index.html` y el texto de la interfaz indican la misma licencia (una mención anterior de «CC-BY-SA 4.0» en la interfaz se eliminó en la auditoría, 2026-10-11, para eliminar la contradicción).
 
-Excepción — materiales de terceros: los resúmenes y descripciones de algunas variantes se apoyan en fuentes públicas (Wikipedia, FIDE, Lichess, chessvariants.com), indicadas en la aplicación como enlaces y agradecimientos. La licencia MIT cubre la contribución original del autor (código, selección, textos propios); cualquier texto tomado o adaptado de terceros permanece bajo la licencia de la fuente (p. ej. CC BY-SA para Wikipedia) y debe ser verificado por quien lo reutilice.
+Excepción — materiales de terceros: los resúmenes y descripciones de algunas variantes se apoyan en fuentes públicas (Wikipedia, FIDE, Lichess, chessvariants.com), indicadas en la aplicación como enlaces y agradecimientos. La licencia Apache-2.0 cubre la contribución original del autor (código, selección, textos propios); cualquier texto tomado o adaptado de terceros permanece bajo la licencia de la fuente (p. ej. CC BY-SA para Wikipedia) y debe ser verificado por quien lo reutilice.
 
 ## Marcas
 
