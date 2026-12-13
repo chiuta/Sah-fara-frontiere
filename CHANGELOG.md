@@ -2,6 +2,10 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH. Istoricul detaliat al versiunilor 14.x se află în secțiunea „Istoric / Changelog” din `README.ro.md`.
 
+## Nepublicat (claude/improve-2026-12)
+
+- Mesaj `<noscript>` în 8 limbi (ro, en, de, es, fr, hu, it, pt), fără stiluri inline sau resurse externe; test static `tests/noscript.test.mjs`.
+
 ## 15.3.5 — 2026-12-13
 
 Audit adversarial (13 decembrie 2026):
