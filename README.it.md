@@ -122,7 +122,7 @@ fff-kit 1.1.4: target touch e dimensione minima del testo; target touch e testo 
 
 ## Licenza
 
-MIT — vedi il file `LICENSE`. L'intestazione di `index.html` e il testo dell'interfaccia indicano la stessa licenza (una precedente menzione «CC-BY-SA 4.0» nell'interfaccia è stata rimossa durante l'audit, 2026-10-11, per eliminare la contraddizione).
+Apache-2.0 — vedi il file `LICENSE`. L'intestazione di `index.html` e il testo dell'interfaccia indicano la stessa licenza (una precedente menzione «CC-BY-SA 4.0» nell'interfaccia è stata rimossa durante l'audit, 2026-10-11, per eliminare la contraddizione).
 
 Eccezione — materiali di terzi: i riassunti e le descrizioni di alcune varianti si basano su fonti pubbliche (Wikipedia, FIDE, Lichess, chessvariants.com), indicate nell'applicazione come link e ringraziamenti. La licenza Apache-2.0 copre il contributo originale dell'autore (codice, selezione, testi propri); qualsiasi testo ripreso o adattato da terzi resta sotto la licenza della fonte (ad es. CC BY-SA per Wikipedia) e deve essere verificato da chi lo riutilizza.
 
