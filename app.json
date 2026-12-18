@@ -31,8 +31,8 @@
     "sah-fara-frontiere.tourSeen",
     "sah-fara-frontiere.welcomeSeen"
   ],
-  "sizeBytes": 3612503,
-  "sha256": "1321587f31343037106abfdc1619b38a5913ef4cce60ad5e3fef80cbc2cadf27",
+  "sizeBytes": 3614125,
+  "sha256": "26b4c6761a83abb9dbbaa8449c005ced5fa1a5d3ae9ea515d284ba582260cafd",
   "csp": {
     "present": true,
     "directives": {
@@ -113,10 +113,10 @@
   "selfSerializing": false,
   "quality": {
     "scores": {
-      "perf": 0,
-      "a11y": 0,
-      "bp": 0,
-      "seo": 0
+      "perf": 12,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
     },
     "date": "2026-12-18",
     "tool": "Lighthouse 12.8.2",
