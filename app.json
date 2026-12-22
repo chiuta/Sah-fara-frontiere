@@ -31,8 +31,8 @@
     "sah-fara-frontiere.tourSeen",
     "sah-fara-frontiere.welcomeSeen"
   ],
-  "sizeBytes": 3614125,
-  "sha256": "26b4c6761a83abb9dbbaa8449c005ced5fa1a5d3ae9ea515d284ba582260cafd",
+  "sizeBytes": 3616563,
+  "sha256": "8a1142daebfe5b697951dd0593087c11176d1e5d814f5e691e91ee6b4c1c273c",
   "csp": {
     "present": true,
     "directives": {
@@ -45,7 +45,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self'",
-      "script-src": "'self' sha256×14",
+      "script-src": "'self' sha256×15",
       "connect-src": "'self'",
       "manifest-src": "'self'",
       "upgrade-insecure-requests": "''"
