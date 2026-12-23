@@ -31,8 +31,8 @@
     "sah-fara-frontiere.tourSeen",
     "sah-fara-frontiere.welcomeSeen"
   ],
-  "sizeBytes": 3617884,
-  "sha256": "d8fc2069100f4c2248cb620deb74188557e6b0161c31403af682b9bc21011577",
+  "sizeBytes": 3617877,
+  "sha256": "93c0e57b0fbd0d1d5298a8c3789fdb93450098e101ace04c654acc82cc848f96",
   "csp": {
     "present": true,
     "directives": {
