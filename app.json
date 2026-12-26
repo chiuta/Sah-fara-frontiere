@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "sah-fara-frontiere",
   "name": "Șah fără frontiere — 706 variante + 299 lexicon · 14 Octombrie 2026",
-  "version": "15.3.5",
-  "updated": "2026-12-13",
+  "version": "15.4.0",
+  "updated": "2026-12-26",
   "description": "Enciclopedie șah: 706 variante propriu-zise și 299 intrări lexicon (istorie, AI, jucători, deschideri). Atelier Atlantykron 2026 · Centrul StrING.",
   "egress": [],
   "permissions": [
@@ -31,8 +31,8 @@
     "sah-fara-frontiere.tourSeen",
     "sah-fara-frontiere.welcomeSeen"
   ],
-  "sizeBytes": 3622878,
-  "sha256": "9b5af4ab8dbe7d52001069109853e810dc2cba6cced2e238c9c226ae2b719e22",
+  "sizeBytes": 3623557,
+  "sha256": "df23f13b039a9dd767fbd78cd5bac39d99af671e1a73f7512cecdc64063de68e",
   "csp": {
     "present": true,
     "directives": {
