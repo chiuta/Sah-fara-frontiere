@@ -51,7 +51,7 @@ for (const [L, rx, cancel] of [['de', /Fortschritt/, 'Abbrechen'], ['en', /progr
   t('service worker activ', reg === 'activated', reg);
   t('manifest real (nu data:)', await p.evaluate(() => { const l = document.querySelector('link[rel=manifest]'); return !!l && /manifest\.webmanifest$/.test(l.getAttribute('href')); }));
   const keys = await p.evaluate(async () => (await caches.keys()));
-  t('cache fff-sah-fara-frontiere-<versiune>', keys.some((k) => /^fff-sah-fara-frontiere-\d+\.\d+\.\d+$/.test(k)), keys);
+  t('cache fff-sah-fara-frontiere-<versiune>', keys.some((k) => /^fff-sah-fara-frontiere-\d+\.\d+\.\d+(\.u[0-9a-f]+)?$/.test(k)), keys);
   await ctx.setOffline(true); await p.reload(); await p.waitForTimeout(4000);
   t('repornire offline: pagina se încarcă', await p.evaluate(() => !!document.getElementById('app-version')) && errs.length === 0, errs);
   await ctx.close();

@@ -4,6 +4,7 @@ Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH. Istoricul detal
 
 ## 15.4.0 — 2026-12-26
 
+- Teste: numele cache-ului service workerului acceptă sufixul `.u<hash>` (cheia de cache e legată de hash-ul paginii, deci orice republicare e detectată).
 - Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
 
 ## 15.3.5 — 2026-12-13
